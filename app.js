@@ -1,3 +1,4 @@
+
 const express = require('express');
 const path = require('path');
 const indexRouter = require('./routes/index');
@@ -21,3 +22,6 @@ app.listen(PORT, () => {
 });
 
   { Client, GatewayIntentBits } = require('discord.js'); MTU3NTY0ODQ1NTUxMzA4NDEwNg.GqH8rC.ieV2ecs40xYyb-0B1ynhauNMLKbT3w0_833nBg
+
+const joinVoiceChannel) = require('@discordjs/voice');
+
