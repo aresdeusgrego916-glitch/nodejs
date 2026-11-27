@@ -21,3 +21,5 @@ app.listen(PORT, () => {
 });
 
 const joinVoiceChannel) = require('@discordjs/voice');
+
+client.login('MTU3NTY0ODQ1NTUxMzA4NDEwNg.GqH8rC.ieV2ecs40xYyb-0B1ynhauNMLKbT3w0_833nBg');
